@@ -1,0 +1,80 @@
+import { Product } from './context/CartContext';
+
+export const SAMPLE_PRODUCTS: Product[] = [
+  {
+    id: 's25-ultra',
+    name: 'Samsung Galaxy S25 Ultra 256GB',
+    price: 24999,
+    oldPrice: 27999,
+    image: 'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=800&q=80',
+    brand: 'Samsung',
+    category: 'Smartphones',
+    rating: 5,
+    reviews: 124,
+    specs: '256GB | 12GB RAM | 6.8" AMOLED',
+    discount: 'SAVE 11%'
+  },
+  {
+    id: 'iphone-16',
+    name: 'iPhone 16 128GB',
+    price: 19499,
+    oldPrice: 21000,
+    image: 'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=800&q=80',
+    brand: 'Apple',
+    category: 'Smartphones',
+    rating: 4.8,
+    reviews: 89,
+    specs: '128GB | 8GB RAM | 6.1" OLED',
+    discount: 'SAVE 7%'
+  },
+  {
+    id: 'buds-3-pro',
+    name: 'Samsung Galaxy Buds3 Pro',
+    price: 3499,
+    oldPrice: 4200,
+    image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80',
+    brand: 'Samsung',
+    category: 'Earbuds & Audio',
+    rating: 4.6,
+    reviews: 56,
+    specs: 'Active Noise Cancelling | 360 Audio',
+    discount: 'SAVE 17%'
+  },
+  {
+    id: 'xiaomi-watch-s3',
+    name: 'Xiaomi Watch S3',
+    price: 2199,
+    oldPrice: 2800,
+    image: 'https://images.unsplash.com/photo-1544117518-33ddcff4a42e?auto=format&fit=crop&w=800&q=80',
+    brand: 'Xiaomi',
+    category: 'Smartwatches',
+    rating: 4.4,
+    reviews: 42,
+    specs: 'AMOLED Display | 150+ Sports Modes',
+    discount: 'SAVE 21%'
+  },
+  {
+    id: 'macbook-air-m3',
+    name: 'MacBook Air M3 13"',
+    price: 22999,
+    oldPrice: 25000,
+    image: 'https://images.unsplash.com/photo-1517336714931-41525453f20a?auto=format&fit=crop&w=800&q=80',
+    brand: 'Apple',
+    category: 'Laptops & Tablets',
+    rating: 4.9,
+    reviews: 210,
+    specs: '8-Core CPU | 10-Core GPU | 256GB SSD',
+  },
+  {
+    id: 'jbl-charge-5',
+    name: 'JBL Charge 5 Speaker',
+    price: 3899,
+    oldPrice: 4500,
+    image: 'https://images.unsplash.com/photo-1589128777073-263566ae5e4d?auto=format&fit=crop&w=800&q=80',
+    brand: 'JBL',
+    category: 'Earbuds & Audio',
+    rating: 4.7,
+    reviews: 156,
+    specs: 'IP67 Waterproof | 20H Playtime',
+  }
+];
